@@ -15,3 +15,6 @@
 *.out
 *.synctex.gz
 *.xdv
+
+# Tailored builds are copied into job folders, not published
+Carson.CV.*.pdf
